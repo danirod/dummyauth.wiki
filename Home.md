@@ -6,6 +6,6 @@ Related links:
 
 * [How do I add Web Sign In to my website?](Web-Sign-In)
 * [How do I add IndieAuth to my website?](IndieAuth)
-* [How to use DummyAuth?](HowToUse)
+* [How to use DummyAuth?](How-to-use)
 
 
