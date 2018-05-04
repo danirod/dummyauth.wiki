@@ -14,4 +14,4 @@ Same thing can be done with GitHub:
 
 Once again, make sure you don't forget to add rel="me" to the link!
 
-Then, [use DummyAuth](HowToUse) or another web sign in form such as [IndieAuth.com](https://indieauth.com) or [IndieLogin.com](https://indielogin.com) to test that you can log in using your homepage and that you can validate your identity using your Twitter account or your GitHub account.
+Then, [use DummyAuth](How-to-use) or another web sign in form such as [IndieAuth.com](https://indieauth.com) or [IndieLogin.com](https://indielogin.com) to test that you can log in using your homepage and that you can validate your identity using your Twitter account or your GitHub account.
