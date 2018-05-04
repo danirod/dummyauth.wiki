@@ -4,7 +4,7 @@ Once you are logged in inside DummyAuth, it will display a webpage with informat
 
 Related links:
 
-* [How do I add Web Sign In to my website?](WebSignIn)
+* [How do I add Web Sign In to my website?](Web-Sign-In)
 * [How do I add IndieAuth to my website?](IndieAuth)
 * [How to use DummyAuth?](HowToUse)
 
